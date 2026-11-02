@@ -2,6 +2,8 @@
 
 O dadosgg guarda as bases de dados usadas nos exemplos do livro de ggplot2 da EKIO Academy. As bases já vêm limpas e documentadas, então o leitor não precisa baixar nem tratar nada.
 
+**Em desenvolvimento.** O pacote ainda tem poucas bases, e elas podem mudar.
+
 ## Instalação
 
 ```r
