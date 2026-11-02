@@ -1,0 +1,24 @@
+Package: dadosgg
+Type: Package
+Title: Dados Reais para o Livro de 'ggplot2' da EKIO Academy
+Version: 0.0.0.9000
+Authors@R:
+    person(
+      "Vinicius", "Oike",
+      email = "viniciusor@ekio.io",
+      role = c("aut", "cre", "cph"),
+      comment = c(ORCID = "0009-0005-8015-9189")
+    )
+Description: Reúne versões estáticas e documentadas das bases de dados usadas
+    nos exemplos do livro de 'ggplot2' da EKIO Academy. As bases ficam prontas
+    para uso, sem download nem limpeza.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Language: pt-BR
+LazyData: true
+Depends: R (>= 4.1.0)
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
