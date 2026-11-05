@@ -25,3 +25,33 @@
 #'   Destino: <https://www.metro.sp.gov.br/pesquisa-od/>. Tabela tratada com
 #'   <https://github.com/viniciusoike/tidypod>.
 "zonas_od"
+
+#' Consumo de energia elétrica no Brasil
+#'
+#' Consumo mensal de energia elétrica no Brasil por classe, de janeiro de 2005
+#' a dezembro de 2025.
+#'
+#' @format Um tibble com uma linha por mês e classe e as colunas abaixo.
+#' \describe{
+#'   \item{data}{Primeiro dia do mês.}
+#'   \item{classe}{Classe de consumo: `Comercial`, `Industrial` ou `Residencial`.}
+#'   \item{consumo_gwh}{Consumo no mês, em GWh.}
+#' }
+#' @source Banco Central do Brasil, Sistema Gerenciador de Séries Temporais,
+#'   séries 1402, 1403 e 1404: <https://www3.bcb.gov.br/sgspub/>.
+"energia"
+
+#' Meta da taxa Selic
+#'
+#' Meta da taxa Selic definida pelo Copom, de 2015 a 2025. Cada linha marca o
+#' início da vigência de uma nova meta, e a primeira linha traz a meta em vigor
+#' em 1º de janeiro de 2015.
+#'
+#' @format Um tibble com uma linha por mudança na meta e as colunas abaixo.
+#' \describe{
+#'   \item{data}{Data em que a meta passou a valer.}
+#'   \item{meta}{Meta da taxa Selic, em % ao ano.}
+#' }
+#' @source Banco Central do Brasil, Sistema Gerenciador de Séries Temporais,
+#'   série 432: <https://www3.bcb.gov.br/sgspub/>.
+"selic"
