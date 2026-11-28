@@ -3,10 +3,8 @@ test_that("ipca has one row per month from 1980 to 2025", {
   expect_named(ipca, c("data", "variacao", "indice"))
   expect_false(anyNA(ipca))
   expect_s3_class(ipca$data, "Date")
-  expect_equal(nrow(ipca), 552)
-  expect_equal(min(ipca$data), as.Date("1980-01-01"))
-  expect_equal(max(ipca$data), as.Date("2025-12-01"))
-  expect_false(is.unsorted(ipca$data, strictly = TRUE))
+  meses <- seq(as.Date("1980-01-01"), as.Date("2025-12-01"), by = "month")
+  expect_equal(ipca$data, meses)
 })
 
 test_that("ipca keeps known monthly rates", {
