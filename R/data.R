@@ -55,3 +55,21 @@
 #' @source Banco Central do Brasil, Sistema Gerenciador de Séries Temporais,
 #'   série 432: <https://www3.bcb.gov.br/sgspub/>.
 "selic"
+
+#' Inflação medida pelo IPCA
+#'
+#' Variação mensal do Índice Nacional de Preços ao Consumidor Amplo (IPCA), de
+#' janeiro de 1980 a dezembro de 2025, e um número-índice que acumula essas
+#' variações.
+#'
+#' @format Um tibble com uma linha por mês e as colunas abaixo.
+#' \describe{
+#'   \item{data}{Primeiro dia do mês.}
+#'   \item{variacao}{Variação do IPCA no mês, em %.}
+#'   \item{indice}{Número-índice do IPCA, com dezembro de 1979 = 100.}
+#' }
+#' @source IBGE, Sistema Nacional de Índices de Preços ao Consumidor, obtido
+#'   no Banco Central do Brasil, Sistema Gerenciador de Séries Temporais, série
+#'   433: <https://www3.bcb.gov.br/sgspub/>. O número-índice é calculado a partir
+#'   da série.
+"ipca"
