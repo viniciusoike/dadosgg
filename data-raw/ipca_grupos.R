@@ -64,12 +64,25 @@ ipca_grupos <- ipca_grupos_raw |>
 
 # Check --------------------------------------------------------------------
 
+# Every month must have one row for each of the nine groups, under these names.
+.grupos <- c(
+  "Alimentação e bebidas",
+  "Habitação",
+  "Artigos de residência",
+  "Vestuário",
+  "Transportes",
+  "Saúde e cuidados pessoais",
+  "Despesas pessoais",
+  "Educação",
+  "Comunicação"
+)
 meses <- seq(as.Date("2012-01-01"), as.Date("2025-12-01"), by = "month")
+grade <- tidyr::expand_grid(data = meses, grupo = .grupos)
+
 stopifnot(
   !anyNA(ipca_grupos),
-  nrow(ipca_grupos) == length(meses) * length(.codigos_grupos),
-  anyDuplicated(ipca_grupos[c("data", "grupo")]) == 0,
-  setequal(ipca_grupos$data, meses)
+  nrow(ipca_grupos) == nrow(grade),
+  nrow(anti_join(grade, ipca_grupos, join_by(data, grupo))) == 0
 )
 
 # Export -------------------------------------------------------------------
