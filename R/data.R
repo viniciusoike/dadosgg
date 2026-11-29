@@ -73,3 +73,22 @@
 #'   433: <https://www3.bcb.gov.br/sgspub/>. O número-índice é calculado a partir
 #'   da série.
 "ipca"
+
+#' Inflação por grupo do IPCA
+#'
+#' Variação mensal e peso de cada um dos nove grupos do Índice Nacional de
+#' Preços ao Consumidor Amplo (IPCA), de janeiro de 2012 a dezembro de 2025.
+#' A soma das variações ponderadas pelos pesos se aproxima da variação do
+#' índice geral, disponível em [ipca].
+#'
+#' @format Um tibble com uma linha por mês e grupo e as colunas abaixo.
+#' \describe{
+#'   \item{data}{Primeiro dia do mês.}
+#'   \item{grupo}{Grupo do IPCA, como `Alimentação e bebidas` ou `Transportes`.}
+#'   \item{variacao}{Variação dos preços do grupo no mês, em %.}
+#'   \item{peso}{Peso do grupo no índice geral no mês, em %.}
+#' }
+#' @source IBGE, Sistema Nacional de Índices de Preços ao Consumidor, tabelas
+#'   1419 (2012 a 2019) e 7060 (desde 2020) do Sidra:
+#'   <https://sidra.ibge.gov.br/pesquisa/snipc/ipca/tabelas>.
+"ipca_grupos"
