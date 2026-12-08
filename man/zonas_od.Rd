@@ -27,6 +27,11 @@ Um tibble com uma linha por zona e as colunas abaixo.
 Companhia do Metropolitano de São Paulo (Metrô), Pesquisa Origem e
 Destino: \url{https://www.metro.sp.gov.br/pesquisa-od/}. Tabela tratada com
 \url{https://github.com/viniciusoike/tidypod}.
+
+Os dados pertencem ao Metrô, que os publica abertamente no portal de
+transparência. O pacote redistribui só a tabela agregada por zona, com
+atribuição, e a licença MIT do pacote não se aplica a eles. Ao usar a base,
+cite a fonte: Metrô, Pesquisa Origem e Destino 2017.
 }
 \usage{
 zonas_od
