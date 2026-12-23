@@ -3,7 +3,11 @@ test_that("pib has one row per quarter from 1996 to 2025", {
   expect_named(pib, c("data", "indice"))
   expect_false(anyNA(pib))
   expect_s3_class(pib$data, "Date")
-  trimestres <- seq(as.Date("1996-01-01"), as.Date("2025-10-01"), by = "quarter")
+  trimestres <- seq(
+    as.Date("1996-01-01"),
+    as.Date("2025-10-01"),
+    by = "quarter"
+  )
   expect_equal(pib$data, trimestres)
 })
 
