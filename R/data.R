@@ -97,3 +97,18 @@
 #'   1419 (2012 a 2019) e 7060 (desde 2020) do Sidra:
 #'   <https://sidra.ibge.gov.br/pesquisa/snipc/ipca/tabelas>.
 "ipca_grupos"
+
+#' PIB trimestral do Brasil
+#'
+#' Número-índice do Produto Interno Bruto (PIB) a preços de mercado, com ajuste
+#' sazonal, do primeiro trimestre de 1996 ao quarto trimestre de 2025.
+#'
+#' @format Um tibble com uma linha por trimestre e as colunas abaixo.
+#' \describe{
+#'   \item{data}{Primeiro dia do trimestre.}
+#'   \item{indice}{Número-índice do PIB encadeado, com média de 1995 = 100.}
+#' }
+#' @source IBGE, Sistema de Contas Nacionais Trimestrais, obtido no Banco
+#'   Central do Brasil, Sistema Gerenciador de Séries Temporais, série 22109:
+#'   <https://www3.bcb.gov.br/sgspub/>.
+"pib"
