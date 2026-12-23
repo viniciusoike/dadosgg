@@ -8,7 +8,7 @@
 Um tibble com uma linha por trimestre e as colunas abaixo.
 \describe{
 \item{data}{Primeiro dia do trimestre.}
-\item{indice}{Número-índice do PIB encadeado, com média de 1995 = 100.}
+\item{indice}{Número-índice de volume, encadeado, com média de 1995 = 100.}
 }
 }
 \source{
@@ -20,7 +20,8 @@ Central do Brasil, Sistema Gerenciador de Séries Temporais, série 22109:
 pib
 }
 \description{
-Número-índice do Produto Interno Bruto (PIB) a preços de mercado, com ajuste
-sazonal, do primeiro trimestre de 1996 ao quarto trimestre de 2025.
+Número-índice de volume do Produto Interno Bruto (PIB) a preços de mercado, com
+ajuste sazonal, do primeiro trimestre de 1996 ao quarto trimestre de 2025. O
+índice acompanha o PIB real, já descontada a inflação.
 }
 \keyword{datasets}
