@@ -1,6 +1,6 @@
-# Build `energia`, `selic` and `ipca` from the Central Bank of Brazil time series system
-# (SGS). The window is fixed so that a new run only changes the data when the
-# source revises it. Run from the package root.
+# Build `energia`, `selic`, `ipca` and `pib` from the Central Bank of Brazil time
+# series system (SGS). The window is fixed so that a new run only changes the
+# data when the source revises it. Run from the package root.
 
 library(dplyr)
 
@@ -50,6 +50,8 @@ selic_raw <- .janelas_selic |>
 
 ipca_raw <- get_sgs(433, "1980-01-01", "2025-12-31")
 
+pib_raw <- get_sgs(22109, "1996-01-01", "2025-12-31")
+
 # Clean --------------------------------------------------------------------
 
 energia <- energia_raw |>
@@ -68,6 +70,10 @@ ipca <- ipca_raw |>
   rename(variacao = valor) |>
   mutate(indice = 100 * cumprod(1 + variacao / 100))
 
+pib <- pib_raw |>
+  arrange(data) |>
+  rename(indice = valor)
+
 # Export -------------------------------------------------------------------
 
-use_data(energia, selic, ipca, overwrite = TRUE, compress = "xz")
+use_data(energia, selic, ipca, pib, overwrite = TRUE, compress = "xz")
